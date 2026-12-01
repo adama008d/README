@@ -1,2 +1,2 @@
 # README
-Projet gpt sol6.1
+Projet gpt sol6.1 pour RiyadExternal c++
